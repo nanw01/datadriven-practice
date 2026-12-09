@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tender_pebble_2997), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-09 |
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-12-09 |
 
 <!-- datadriven:index:end -->
