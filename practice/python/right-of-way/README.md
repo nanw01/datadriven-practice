@@ -1,6 +1,6 @@
 # Right of Way
 
-*Every packet asks the same question of the firewall. Answer it the way the table intends.*
+*The narrowest rule runs this gate*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/right_of_way)
 
